@@ -23,6 +23,14 @@ const FeatureList = [
     ),
     link: 'logs/about',
   },
+  {
+    title: 'Styles',
+    Svg: require('@site/static/img/styles.svg').default,
+    description: (
+      <>A set of UI elements and patterns with rules and guidelines.</>
+    ),
+    link: 'styles/about',
+  },
 ]
 
 function Feature({ Svg, title, description, link }) {
