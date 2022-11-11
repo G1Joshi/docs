@@ -35,6 +35,18 @@ const config = {
     ],
   ],
 
+  plugins: [
+    [
+      '@docusaurus/plugin-content-docs',
+      {
+        id: 'analysis_options',
+        path: 'analysis_options',
+        routeBasePath: 'analysis_options',
+        sidebarPath: require.resolve('./sidebars.js'),
+      },
+    ],
+  ],
+
   themeConfig:
     /** @type {import('@docusaurus/preset-classic').ThemeConfig} */
     ({
@@ -55,6 +67,15 @@ const config = {
       footer: {
         style: 'dark',
         links: [
+          {
+            title: 'Docs',
+            items: [
+              {
+                label: 'Analysis Options',
+                to: 'analysis_options/about',
+              },
+            ],
+          },
           {
             title: 'Social',
             items: [
