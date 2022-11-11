@@ -45,6 +45,15 @@ const config = {
         sidebarPath: require.resolve('./sidebars.js'),
       },
     ],
+    [
+      '@docusaurus/plugin-content-docs',
+      {
+        id: 'logs',
+        path: 'logs',
+        routeBasePath: 'logs',
+        sidebarPath: require.resolve('./sidebars.js'),
+      },
+    ],
   ],
 
   themeConfig:
@@ -73,6 +82,10 @@ const config = {
               {
                 label: 'Analysis Options',
                 to: 'analysis_options/about',
+              },
+              {
+                label: 'Logs',
+                to: 'logs/about',
               },
             ],
           },
