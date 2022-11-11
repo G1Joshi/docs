@@ -15,6 +15,14 @@ const FeatureList = [
     ),
     link: 'analysis_options/about',
   },
+  {
+    title: 'Logs',
+    Svg: require('@site/static/img/logs.svg').default,
+    description: (
+      <>An extensible logger for applications, packages and plugins.</>
+    ),
+    link: 'logs/about',
+  },
 ]
 
 function Feature({ Svg, title, description, link }) {
