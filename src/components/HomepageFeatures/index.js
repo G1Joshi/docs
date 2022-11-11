@@ -16,20 +16,20 @@ const FeatureList = [
     link: 'analysis_options/about',
   },
   {
-    title: 'Logs',
-    Svg: require('@site/static/img/logs.svg').default,
+    title: 'Logster',
+    Svg: require('@site/static/img/logster.svg').default,
     description: (
       <>An extensible logger for applications, packages and plugins.</>
     ),
-    link: 'logs/about',
+    link: 'logster/about',
   },
   {
-    title: 'Styles',
-    Svg: require('@site/static/img/styles.svg').default,
+    title: 'Stylish',
+    Svg: require('@site/static/img/stylish.svg').default,
     description: (
       <>A set of UI elements and patterns with rules and guidelines.</>
     ),
-    link: 'styles/about',
+    link: 'stylish/about',
   },
 ]
 

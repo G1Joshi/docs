@@ -48,18 +48,18 @@ const config = {
     [
       '@docusaurus/plugin-content-docs',
       {
-        id: 'logs',
-        path: 'logs',
-        routeBasePath: 'logs',
+        id: 'logster',
+        path: 'logster',
+        routeBasePath: 'logster',
         sidebarPath: require.resolve('./sidebars.js'),
       },
     ],
     [
       '@docusaurus/plugin-content-docs',
       {
-        id: 'styles',
-        path: 'styles',
-        routeBasePath: 'styles',
+        id: 'stylish',
+        path: 'stylish',
+        routeBasePath: 'stylish',
         sidebarPath: require.resolve('./sidebars.js'),
       },
     ],
@@ -93,12 +93,12 @@ const config = {
                 to: 'analysis_options/about',
               },
               {
-                label: 'Logs',
-                to: 'logs/about',
+                label: 'Logster',
+                to: 'logster/about',
               },
               {
-                label: 'Styles',
-                to: 'styles/about',
+                label: 'Stylish',
+                to: 'stylish/about',
               },
             ],
           },
