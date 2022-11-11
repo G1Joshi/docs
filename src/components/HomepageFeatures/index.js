@@ -3,7 +3,19 @@ import clsx from 'clsx'
 import React from 'react'
 import styles from './styles.module.css'
 
-const FeatureList = []
+const FeatureList = [
+  {
+    title: 'Analysis Options',
+    Svg: require('@site/static/img/analysis_options.svg').default,
+    description: (
+      <>
+        The set of rules that encourage good coding practices for applications,
+        packages, and plugins.
+      </>
+    ),
+    link: 'analysis_options/about',
+  },
+]
 
 function Feature({ Svg, title, description, link }) {
   return (
