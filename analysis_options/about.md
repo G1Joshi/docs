@@ -1,4 +1,4 @@
-# Analysis Options for Dart/Flutter
+# Analysis Options
 
 ![publisher][publisher]
 ![version][version]
