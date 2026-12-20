@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="240" viewBox="0 0 400 240">
+  <title>SwiftPlus — Swift and SwiftUI extensions</title>
+  <ellipse cx="200" cy="202" rx="142" ry="11" fill="#6c63ff" opacity="0.14"/>
+
+  <!-- Secondary stacked card (SwiftUIPlus layer) -->
+  <rect x="86" y="26" width="228" height="136" rx="14" fill="#6c63ff" opacity="0.28"/>
+
+  <!-- Primary Swift editor card -->
+  <rect x="64" y="40" width="242" height="146" rx="14" fill="#3f3d56"/>
+  <circle cx="84" cy="55" r="3.5" fill="#ff6b6b" opacity="0.9"/>
+  <circle cx="97" cy="55" r="3.5" fill="#ffd166" opacity="0.9"/>
+  <circle cx="110" cy="55" r="3.5" fill="#06d6a0" opacity="0.9"/>
+  <rect x="130" y="51" width="84" height="7" rx="3.5" fill="#ffffff" opacity="0.22"/>
+  <rect x="76" y="70" width="218" height="104" rx="8" fill="#ffffff"/>
+
+  <!-- Stylized Swift wing mark -->
+  <path d="M132 100c14 10 24 22 26 30-10-5-22-14-31-24 10 15 21 25 32 32-11 6-26 6-40-3 15 17 44 20 60 6 4 2 7 6 8 11 4-8 3-17-3-24 2-11-3-25-15-36 3 9 2 18-3 24-9-9-20-16-34-16z" fill="#f05138"/>
+
+  <!-- Extension code bars -->
+  <rect x="200" y="92" width="70" height="9" rx="4.5" fill="#6c63ff"/>
+  <rect x="200" y="110" width="54" height="8" rx="4" fill="#3f3d56" opacity="0.5"/>
+  <rect x="200" y="126" width="66" height="8" rx="4" fill="#3f3d56" opacity="0.3"/>
+  <rect x="200" y="142" width="44" height="8" rx="4" fill="#f05138" opacity="0.45"/>
+
+  <!-- Plus badge -->
+  <circle cx="300" cy="146" r="36" fill="#6c63ff" stroke="#ffffff" stroke-width="4"/>
+  <path d="M300 128v36M282 146h36" stroke="#ffffff" stroke-width="8" stroke-linecap="round"/>
+</svg>
